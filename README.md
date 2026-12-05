@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**3** solved · 0 problems · 0 labs · 2 math · 1 intuition
+**4** solved · 0 problems · 0 labs · 3 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Matrix Basics](https://www.deep-ml.com/math-problems/9) | easy | 2026-12-04 | [solution](math/0009-matrix-basics) |
 | [Determinants and Trace](https://www.deep-ml.com/math-problems/11) | medium | 2026-12-04 | [solution](math/0011-determinants-and-trace) |
+| [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2026-12-05 | [solution](math/0013-solving-linear-systems) |
 
 ## Intuition
 

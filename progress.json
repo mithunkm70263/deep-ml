@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:12:32.415Z",
+  "generated_at": "2026-12-05T10:07:32.188Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -35,6 +35,17 @@
       "path": "math/0011-determinants-and-trace",
       "first_solved_at": "2026-12-04T13:12:31.324Z",
       "last_pushed_at": "2026-12-04T13:12:31.324Z"
+    },
+    "math:13": {
+      "kind": "math",
+      "id": "13",
+      "title": "Solving Linear Systems",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/13",
+      "path": "math/0013-solving-linear-systems",
+      "first_solved_at": "2026-12-05T10:07:31.375Z",
+      "last_pushed_at": "2026-12-05T10:07:31.375Z"
     }
   }
 }
