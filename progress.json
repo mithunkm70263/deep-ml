@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:12:49.139Z",
+  "generated_at": "2026-12-20T14:10:26.834Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -57,6 +57,17 @@
       "path": "math/0014-orthogonality-and-projections",
       "first_solved_at": "2026-12-05T10:12:47.590Z",
       "last_pushed_at": "2026-12-05T10:12:47.590Z"
+    },
+    "math:12": {
+      "kind": "math",
+      "id": "12",
+      "title": "Inverse and Rank",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/12",
+      "path": "math/0012-inverse-and-rank",
+      "first_solved_at": "2026-12-20T14:10:26.140Z",
+      "last_pushed_at": "2026-12-20T14:10:26.140Z"
     }
   }
 }
